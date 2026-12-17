@@ -1,12 +1,12 @@
 const { Section, Container, Tabs, Card, Stat, Badge, Text, Eyebrow, Button } = window.ChaparralCreativeDesignSystem_f508d7;
 
 const CASES = [
-  { sector: 'Local government', title: 'Permitting pages that answer the question', text: 'Rebuilt 40 service pages around what residents actually search. Call volume to the desk fell a third.', stat: ['-33%', 'Inbound calls'] },
-  { sector: 'Nonprofit', title: 'Donation page that finishes the job', text: 'One form, three fields, no redirect. Recurring gifts doubled in two quarters.', stat: ['2.1×', 'Recurring gifts'] },
-  { sector: 'Service business', title: 'Paid search that pays', text: 'Cut match types down to what converted and moved the budget to weekday mornings.', stat: ['-38%', 'Cost per lead'] },
-  { sector: 'Local government', title: 'One site, five departments', text: 'Consolidated five microsites into a single searchable site with shared templates.', stat: ['+184%', 'Organic sessions'] },
-  { sector: 'Nonprofit', title: 'Grant reporting people read', text: 'Turned a 30-page annual report into a page with the numbers up front.', stat: ['14 min', 'Median read time'] },
-  { sector: 'Service business', title: 'Brand refresh that shipped', text: 'Logo, vehicle wrap and templates the office manager can edit without us.', stat: ['6 wks', 'Start to launch'] },
+  { sector: 'Local government', title: 'Case study placeholder', text: 'Add a real project summary before publishing.', stat: ['XX', 'Real result goes here'] },
+  { sector: 'Nonprofit', title: 'Case study placeholder', text: 'Add a real project summary before publishing.', stat: ['XX', 'Real result goes here'] },
+  { sector: 'Service business', title: 'Case study placeholder', text: 'Add a real project summary before publishing.', stat: ['XX', 'Real result goes here'] },
+  { sector: 'Local government', title: 'Case study placeholder', text: 'Add a real project summary before publishing.', stat: ['XX', 'Real result goes here'] },
+  { sector: 'Nonprofit', title: 'Case study placeholder', text: 'Add a real project summary before publishing.', stat: ['XX', 'Real result goes here'] },
+  { sector: 'Service business', title: 'Case study placeholder', text: 'Add a real project summary before publishing.', stat: ['XX', 'Real result goes here'] },
 ];
 
 function Work({ go }) {

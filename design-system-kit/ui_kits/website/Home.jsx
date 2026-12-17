@@ -46,10 +46,10 @@ function Home({ go }) {
       <Section tone="inverse">
         <Container>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 'var(--cc-space-8)' }}>
-            <Stat value="+184%" label="Organic sessions, 12 months" />
-            <Stat value="214" label="Leads last quarter" />
-            <Stat value="38%" label="Lower cost per lead" />
-            <Stat value="11 yrs" label="Average client tenure" />
+            <Stat value="XX" label="Placeholder: add a real result" />
+            <Stat value="XX" label="Placeholder: add a real result" />
+            <Stat value="XX" label="Placeholder: add a real result" />
+            <Stat value="XX" label="Placeholder: add a real result" />
           </div>
         </Container>
       </Section>
@@ -59,8 +59,8 @@ function Home({ go }) {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 'var(--cc-space-12)', alignItems: 'center' }}>
             <div>
               <Badge tone="accent">Local government</Badge>
-              <Text variant="subheading" as="h3" style={{ margin: '16px 0 12px' }}>“Call volume to the permitting desk dropped a third. People find what they need online now.”</Text>
-              <Text variant="body-sm" style={{ margin: 0 }}>Assistant City Manager, West Texas municipality</Text>
+              <Text variant="subheading" as="h3" style={{ margin: '16px 0 12px' }}>“Placeholder quote. Use a real, approved client quote before publishing.”</Text>
+              <Text variant="body-sm" style={{ margin: 0 }}>Client name, title and organization</Text>
             </div>
             <div style={{ background: 'var(--cc-sage-tint)', borderRadius: 'var(--cc-radius-lg)', height: 240, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <Text variant="caption" style={{ margin: 0 }}>Image placeholder — real work, real places</Text>

@@ -811,17 +811,17 @@ function Home({
       gap: 'var(--cc-space-8)'
     }
   }, /*#__PURE__*/React.createElement(Stat, {
-    value: "+184%",
-    label: "Organic sessions, 12 months"
+    value: "XX",
+    label: "Placeholder: add a real result"
   }), /*#__PURE__*/React.createElement(Stat, {
-    value: "214",
-    label: "Leads last quarter"
+    value: "XX",
+    label: "Placeholder: add a real result"
   }), /*#__PURE__*/React.createElement(Stat, {
-    value: "38%",
-    label: "Lower cost per lead"
+    value: "XX",
+    label: "Placeholder: add a real result"
   }), /*#__PURE__*/React.createElement(Stat, {
-    value: "11 yrs",
-    label: "Average client tenure"
+    value: "XX",
+    label: "Placeholder: add a real result"
   })))), /*#__PURE__*/React.createElement(Section, null, /*#__PURE__*/React.createElement(Container, null, /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'grid',
@@ -837,12 +837,12 @@ function Home({
     style: {
       margin: '16px 0 12px'
     }
-  }, "\u201CCall volume to the permitting desk dropped a third. People find what they need online now.\u201D"), /*#__PURE__*/React.createElement(Text, {
+  }, "\u201CPlaceholder quote. Use a real, approved client quote before publishing.\u201D"), /*#__PURE__*/React.createElement(Text, {
     variant: "body-sm",
     style: {
       margin: 0
     }
-  }, "Assistant City Manager, West Texas municipality")), /*#__PURE__*/React.createElement("div", {
+  }, "Client name, title and organization")), /*#__PURE__*/React.createElement("div", {
     style: {
       background: 'var(--cc-sage-tint)',
       borderRadius: 'var(--cc-radius-lg)',
@@ -1004,34 +1004,34 @@ const {
 } = window.ChaparralCreativeDesignSystem_f508d7;
 const CASES = [{
   sector: 'Local government',
-  title: 'Permitting pages that answer the question',
-  text: 'Rebuilt 40 service pages around what residents actually search. Call volume to the desk fell a third.',
-  stat: ['-33%', 'Inbound calls']
+  title: 'Case study placeholder',
+  text: 'Add a real project summary before publishing.',
+  stat: ['XX', 'Real result goes here']
 }, {
   sector: 'Nonprofit',
-  title: 'Donation page that finishes the job',
-  text: 'One form, three fields, no redirect. Recurring gifts doubled in two quarters.',
-  stat: ['2.1×', 'Recurring gifts']
+  title: 'Case study placeholder',
+  text: 'Add a real project summary before publishing.',
+  stat: ['XX', 'Real result goes here']
 }, {
   sector: 'Service business',
-  title: 'Paid search that pays',
-  text: 'Cut match types down to what converted and moved the budget to weekday mornings.',
-  stat: ['-38%', 'Cost per lead']
+  title: 'Case study placeholder',
+  text: 'Add a real project summary before publishing.',
+  stat: ['XX', 'Real result goes here']
 }, {
   sector: 'Local government',
-  title: 'One site, five departments',
-  text: 'Consolidated five microsites into a single searchable site with shared templates.',
-  stat: ['+184%', 'Organic sessions']
+  title: 'Case study placeholder',
+  text: 'Add a real project summary before publishing.',
+  stat: ['XX', 'Real result goes here']
 }, {
   sector: 'Nonprofit',
-  title: 'Grant reporting people read',
-  text: 'Turned a 30-page annual report into a page with the numbers up front.',
-  stat: ['14 min', 'Median read time']
+  title: 'Case study placeholder',
+  text: 'Add a real project summary before publishing.',
+  stat: ['XX', 'Real result goes here']
 }, {
   sector: 'Service business',
-  title: 'Brand refresh that shipped',
-  text: 'Logo, vehicle wrap and templates the office manager can edit without us.',
-  stat: ['6 wks', 'Start to launch']
+  title: 'Case study placeholder',
+  text: 'Add a real project summary before publishing.',
+  stat: ['XX', 'Real result goes here']
 }];
 function Work({
   go
